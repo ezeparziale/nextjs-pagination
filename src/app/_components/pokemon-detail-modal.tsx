@@ -1,8 +1,10 @@
 "use client"
 
+import { useRouter } from "next/navigation"
+
 import type { ReactNode } from "react"
 
-import { useRouter } from "next/navigation"
+import { POKEMON_DETAIL_TITLE_ID } from "@/lib/pokemon"
 
 import {
   Dialog,
@@ -11,7 +13,6 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog"
-import { POKEMON_DETAIL_TITLE_ID } from "@/lib/pokemon"
 
 export default function PokemonDetailModal({ children }: { children: ReactNode }) {
   const router = useRouter()

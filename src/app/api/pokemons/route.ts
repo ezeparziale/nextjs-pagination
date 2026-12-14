@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server"
 
-import { getPokemonsPage } from "@/data/pokemons"
 import { parseTableQuery } from "@/data/pokemon-table-params"
+import { getPokemonsPage } from "@/data/pokemons"
 
 export async function GET(request: NextRequest) {
   const query = parseTableQuery(request.nextUrl.searchParams)

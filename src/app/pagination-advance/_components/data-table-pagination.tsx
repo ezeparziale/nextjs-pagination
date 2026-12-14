@@ -1,5 +1,6 @@
 "use client"
 
+import { DEFAULT_PAGE_SIZE, PAGE_SIZE_OPTIONS } from "@/data/pokemon-table-params"
 import type { ReactTable, RowData } from "@tanstack/react-table"
 import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight } from "lucide-react"
 
@@ -12,10 +13,6 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 
-import {
-  DEFAULT_PAGE_SIZE,
-  PAGE_SIZE_OPTIONS,
-} from "@/data/pokemon-table-params"
 import type { DataTableFeatures } from "./data-table-features"
 
 interface DataTablePaginationProps<TData extends RowData> {
